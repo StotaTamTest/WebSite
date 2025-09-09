@@ -1,0 +1,190 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    padding: 0 20px; /* Отступы слева и справа для всего тела */
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #f8f8f8; /* Цвет фона для заголовка */
+    border-bottom: 1px solid #ccc; /* Нижняя граница */
+}
+
+header div {
+    display: flex;
+    align-items: center;
+}
+
+header p {
+    margin-right: 50px;
+    font-size: 24px;
+}
+
+button {
+    margin-left: 10px;
+    padding: 10px 15px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    text-decoration: underline;
+}
+
+.login-button {
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+}
+
+.login-button:hover {
+    background-color: darkgray;
+}
+
+.product-container {
+    display: flex;
+    align-items: center;
+    margin: 20px 0; /* Отступы вокруг контейнера продукта */
+}
+
+.product-image {
+    max-width: 200px; /* Максимальная ширина изображения продукта */
+    margin-right: 20px; /* Отступ справа от изображения */
+}
+
+.product-details {
+    flex: 1; /* Занимает оставшееся пространство */
+}
+
+.price {
+    font-size: 20px; /* Размер шрифта для цены */
+    color: #d9534f; /* Цвет для выделения цены */
+}
+
+.related-products {
+    margin-top: 40px; /* Отступ сверху для разделения с основным контентом */
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); /* Автоматическая сетка для продуктов */
+    gap: 15px; /* Промежутки между элементами сетки */
+}
+
+.product-item {
+    border: 1px solid #ccc; /* Рамка вокруг продукта */
+    border-radius: 5px; /* Закругленные углы */
+    padding: 10px; /* Отступ внутри элемента продукта */
+    text-align: center; /* Выравнивание текста по центру */
+}
+
+.product-item img {
+    max-width: 100%; /* Максимальная ширина изображения продукта */
+    height: auto; /* Автоматическая высота */
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-top: 1px solid #ccc; /* Добавляем верхнюю границу */
+    margin-top: 40px; /* Отступ сверху для отделения от основного контента */
+    background-color: #f8f8f8; /* Цвет фона для подвала */
+}
+
+footer div {
+    display: flex;
+    align-items: center;
+}
+
+footer p {
+    margin-right: 50px;
+    font-size: 24px;
+}
+
+footer button {
+    margin-left: 10px;
+    padding: 10px 15px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+footer button:hover {
+    text-decoration: underline;
+}
+
+h2 {
+    color: #333; /* Цвет заголовков */
+    margin: 20px 0; /* Отступы вокруг заголовков */
+}
+
+.bolt {
+    font-weight: bold; /* Жирный шрифт для выделения */
+}
+
+.form-container {
+    max-width: 90%; /* Максимальная ширина формы */
+    margin: 20px auto; /* Центрирование формы */
+    padding: 20px; /* Отступы внутри формы */
+    border: 1px solid #ccc; /* Рамка вокруг формы */
+    border-radius: 5px; /* Закругленные углы */
+    background-color: #fff; /* Цвет фона формы */
+}
+
+.name-container {
+    display: flex; /* Используем flexbox для размещения имени и фамилии рядом */
+    justify-content: space-between; /* Распределяем пространство между элементами */
+}
+
+.input-group {
+    flex: 1; /* Делаем группы ввода равной ширины */
+    margin-right: 10px; /* Отступ справа для первой группы */
+}
+
+.input-group:last-child {
+    margin-right: 0; /* Убираем отступ для последней группы */
+}
+
+textarea {
+    width: 100%; /* Ширина текстовых полей */
+    height: 100px; /* Высота текстовых полей */
+    margin-top: 5px; /* Отступ сверху для текстовых полей */
+}
+
+.black_button {
+    background-color: black; /* Черный фон */
+    color: white; /* Белый текст */
+    padding: 10px 15px; /* Отступы внутри кнопки */
+    border: none; /* Убираем рамку */
+    border-radius: 5px; /* Закругленные углы */
+    cursor: pointer; /* Курсор при наведении */
+    font-size: 16px; /* Размер шрифта */
+}
+
+.black_button:hover {
+    background-color: darkgray; /* Цвет кнопки при наведении */
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Устанавливаем 3 колонки */
+    gap: 30px; /* Промежутки между элементами сетки */
+    padding: 25px;
+}
+
+.container {
+    display: flex; /* Используем Flexbox для размещения элементов в строку */
+    justify-content: space-between; /* Распределяем пространство между элементами */
+    align-items: center; /* Выравниваем элементы по центру по вертикали */
+    flex-wrap: wrap; /* Позволяем элементам переходить на новую строку, если не помещаются */
+    gap: 15px; /* Промежутки между элементами */
+}
